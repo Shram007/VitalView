@@ -1,18 +1,22 @@
 import { useEffect, useState } from 'react'
 import SearchBar from '../components/SearchBar'
 import PatientList from '../components/PatientList'
-import { getPatients, searchPatients } from '../lib/api'
+import { loadLocalPatients, searchLocalPatients } from '../lib/api'
 import type { Patient } from '../lib/types'
 
 export default function Dashboard() {
   const [patients, setPatients] = useState<Patient[]>([])
+  const [filteredPatients, setFilteredPatients] = useState<Patient[]>([])
   const [loading, setLoading] = useState<boolean>(true)
   const [error, setError] = useState<string | null>(null)
 
   useEffect(() => {
     setLoading(true)
-    getPatients()
-      .then((list) => setPatients(list))
+    loadLocalPatients()
+      .then((data) => {
+        setPatients(data)
+        setFilteredPatients(data)
+      })
       .catch((e) => setError(String(e)))
       .finally(() => setLoading(false))
   }, [])
@@ -22,11 +26,10 @@ export default function Dashboard() {
     setLoading(true)
     try {
       if (!query.trim()) {
-        const all = await getPatients()
-        setPatients(all)
+        setFilteredPatients(patients)
       } else {
-        const res = await searchPatients(query)
-        setPatients(res.results)
+        const results = await searchLocalPatients(query, patients)
+        setFilteredPatients(results)
       }
     } catch (e: any) {
       setError(String(e?.message || e))
@@ -35,21 +38,21 @@ export default function Dashboard() {
     }
   }
 
-
-
   return (
     <section className="panel">
       <SearchBar onSearch={handleSearch} />
       {loading ? (
-        <div className="empty">Loading…</div>
+        <div className="empty">Loading patient data…</div>
       ) : error ? (
         <div className="empty">Error: {error}</div>
       ) : (
         <>
           <div style={{ padding: '0 16px 8px 16px' }}>
-            <div style={{ color: 'var(--muted)' }}>{patients.length} patient{patients.length === 1 ? '' : 's'}</div>
+            <div style={{ color: 'var(--muted)' }}>
+              {filteredPatients.length} of {patients.length} patient{filteredPatients.length === 1 ? '' : 's'}
+            </div>
           </div>
-          <PatientList patients={patients} />
+          <PatientList patients={filteredPatients} />
         </>
       )}
     </section>

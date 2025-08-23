@@ -2,6 +2,44 @@ import type { HealthResponse, Patient, SearchResponse, Recommendation } from './
 
 const API_BASE = '/api'
 
+// Load patient data from local JSON file and transform to match existing interface
+export async function loadLocalPatients(): Promise<Patient[]> {
+  try {
+    const response = await fetch('/data/us_patients_100.json')
+    if (!response.ok) {
+      throw new Error(`Failed to load patient data: ${response.status}`)
+    }
+    const rawData = await response.json()
+    
+    // Transform the rich data to match the existing Patient interface
+    return rawData.map((patient: any, index: number) => ({
+      id: patient.demographics.mrn || `MRN${String(index + 1).padStart(6, '0')}`,
+      name: patient.demographics.name,
+      age: patient.demographics.age,
+      sex: patient.demographics.gender === 'Male' ? 'M' : patient.demographics.gender === 'Female' ? 'F' : 'X',
+      conditions: patient.pastVisits?.map((visit: any) => visit.diagnosis) || [],
+      last_visit: patient.pastVisits?.[0]?.date || patient.vitals?.lastUpdated || new Date().toISOString(),
+      notes: `MRN: ${patient.demographics.mrn} • Phone: ${patient.demographics.phone} • Address: ${patient.demographics.address}`
+    }))
+  } catch (error) {
+    console.error('Error loading local patient data:', error)
+    throw error
+  }
+}
+
+// Search patients in local data
+export async function searchLocalPatients(query: string, patients: Patient[]): Promise<Patient[]> {
+  if (!query.trim()) return patients
+  
+  const searchTerm = query.toLowerCase()
+  return patients.filter(patient => 
+    patient.name.toLowerCase().includes(searchTerm) ||
+    patient.id.toLowerCase().includes(searchTerm) ||
+    patient.conditions.some(condition => condition.toLowerCase().includes(searchTerm)) ||
+    patient.notes?.toLowerCase().includes(searchTerm)
+  )
+}
+
 // Simple typed GET helper with query params support
 async function getJSON<T>(path: string, params?: Record<string, string>): Promise<T> {
   const url = new URL(path, window.location.origin)
