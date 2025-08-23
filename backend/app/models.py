@@ -1,4 +1,4 @@
-from typing import List, Literal, Optional
+from typing import List
 from pydantic import BaseModel
 
 class HealthResponse(BaseModel):
@@ -6,19 +6,27 @@ class HealthResponse(BaseModel):
     service: str
     version: str
 
-class Patient(BaseModel):
-    id: str
+class UserModel(BaseModel):
     name: str
     age: int
-    sex: Literal['M', 'F', 'X'] = 'X'
-    conditions: List[str] = []
-    last_visit: str  # ISO date e.g. "2025-08-01"
-    notes: Optional[str] = None
+    gender: str
+    mrn: str
+    dob: str
+    phone: str
+    address: str
 
-class SearchResponse(BaseModel):
+class PageMeta(BaseModel):
+    total: int
+    page: int
+    page_size: int
+    pages: int
+    has_next: bool
+    has_prev: bool
+
+class UsersPage(BaseModel):
+    items: List[UserModel]
+    meta: PageMeta
+
+class SearchUsersResponse(BaseModel):
     query: str
-    results: List[Patient]
-
-class Recommendation(BaseModel):
-    patient_id: str
-    recommendations: List[str]
+    results: List[UserModel]
