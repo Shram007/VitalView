@@ -3,6 +3,7 @@ import Header from './components/Header'
 import Dashboard from './pages/Dashboard'
 import { getHealth } from './lib/api'
 import type { HealthResponse } from './lib/types'
+import { ThemeProvider } from './lib/theme'
 
 export default function App() {
   const [health, setHealth] = useState<HealthResponse | null>(null)
@@ -26,11 +27,13 @@ export default function App() {
   }, [])
 
   return (
-    <div className="app-shell">
-      <Header apiOnline={online} version={health?.version} />
-      <main className="container">
-        <Dashboard />
-      </main>
-    </div>
+    <ThemeProvider>
+      <div className="app-shell">
+        <Header apiOnline={online} version={health?.version} />
+        <main className="container">
+          <Dashboard />
+        </main>
+      </div>
+    </ThemeProvider>
   )
 }
