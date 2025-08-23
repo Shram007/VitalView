@@ -19,7 +19,7 @@ export async function loadLocalPatients(): Promise<Patient[]> {
       sex: patient.demographics.gender === 'Male' ? 'M' : patient.demographics.gender === 'Female' ? 'F' : 'X',
       conditions: patient.pastVisits?.map((visit: any) => visit.diagnosis) || [],
       last_visit: patient.pastVisits?.[0]?.date || patient.vitals?.lastUpdated || new Date().toISOString(),
-      notes: `MRN: ${patient.demographics.mrn} • Phone: ${patient.demographics.phone} • Address: ${patient.demographics.address}`
+      notes: `MRN: ${patient.demographics.mrn} • Phone: ${patient.demographics.phone}`
     }))
   } catch (error) {
     console.error('Error loading local patient data:', error)

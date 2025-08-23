@@ -165,3 +165,202 @@ body {
 .empty {
   padding: 24px; text-align: center; color: var(--muted);
 }
+
+/* Ultra Sleek Patient Card Styles */
+.patient-card-ultra-sleek {
+  border: 1px solid var(--card-border);
+  background: var(--panel);
+  border-radius: 20px;
+  padding: 0;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+.patient-card-ultra-sleek:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  border-color: var(--accent);
+}
+
+.patient-card-ultra-sleek::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), #8ed1ff);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.patient-card-ultra-sleek:hover::before {
+  opacity: 1;
+}
+
+.card-header-sleek {
+  background: linear-gradient(135deg, var(--panel), var(--panel-2));
+  padding: 24px 24px 20px 24px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.header-content {
+  flex: 1;
+}
+
+.patient-name-sleek {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 6px;
+  letter-spacing: -0.8px;
+  line-height: 1.2;
+}
+
+.patient-mrn {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+  letter-spacing: 0.5px;
+}
+
+.status-indicator {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--green);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px rgba(49, 208, 170, 0.2);
+}
+
+.card-content-sleek {
+  padding: 0 24px 24px 24px;
+}
+
+.stats-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-pill {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.stat-pill:hover {
+  background: var(--panel);
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.stat-icon {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.stat-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: 0.2px;
+}
+
+.conditions-minimal {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.condition-tag {
+  background: linear-gradient(135deg, var(--accent), #8ed1ff);
+  color: #0b0f14;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: capitalize;
+  box-shadow: 0 2px 8px rgba(77, 163, 255, 0.3);
+}
+
+.condition-count {
+  background: var(--panel-2);
+  color: var(--muted);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  letter-spacing: 0.3px;
+}
+
+.contact-minimal {
+  padding: 12px 16px;
+  background: var(--panel-2);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.contact-minimal:hover {
+  background: var(--panel);
+  border-color: var(--accent);
+}
+
+.phone-text {
+  font-size: 13px;
+  color: var(--text);
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+/* Responsive adjustments for ultra sleek cards */
+@media (max-width: 768px) {
+  .patient-card-ultra-sleek {
+    border-radius: 16px;
+  }
+  
+  .card-header-sleek {
+    padding: 20px 20px 16px 20px;
+  }
+  
+  .card-content-sleek {
+    padding: 0 20px 20px 20px;
+  }
+  
+  .patient-name-sleek {
+    font-size: 20px;
+  }
+  
+  .stats-row {
+    gap: 8px;
+  }
+  
+  .stat-pill {
+    padding: 6px 12px;
+  }
+}
