@@ -61,6 +61,7 @@ def list_all_users_from_ehr(filepath: str = EHR_USERS_PATH) -> List[UserModel]:
     return users
 
 
+
 def paginate_list(items: List[Any], page: int, page_size: int) -> Tuple[List[Any], PageMeta]:
     total = len(items)
     if page_size <= 0:

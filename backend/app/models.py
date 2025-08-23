@@ -1,4 +1,4 @@
-from typing import List
+from typing import List, Literal
 from pydantic import BaseModel
 
 class HealthResponse(BaseModel):
@@ -30,3 +30,11 @@ class UsersPage(BaseModel):
 class SearchUsersResponse(BaseModel):
     query: str
     results: List[UserModel]
+
+class UserBundle(BaseModel):
+    user: UserModel
+    ehr: str
+    # FastAPI will emit this as base64 in JSON
+    audio_content: bytes
+    audio_mime_type: Literal["audio/wav", "audio/mpeg", "audio/mp4", "audio/ogg"] = "audio/wav"
+    transcript: str

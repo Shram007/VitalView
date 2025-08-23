@@ -1,6 +1,6 @@
 from typing import List
 from fastapi import FastAPI, HTTPException, Query
-from .models import HealthResponse, UsersPage, UserModel
+from .models import HealthResponse, UsersPage, UserModel,UserBundle
 from .data import paginate_list, list_all_users_from_ehr
 from typing import Union
 
@@ -41,12 +41,29 @@ def list_users(
     return UsersPage(items=items, meta=meta)
 
 
-# @app.get("/api/patients/{patient_id}", response_model=Patient, tags=["patients"])
-# def get_patient(patient_id: str):
-#     patient = get_patient_by_id(patient_id)
-#     if not patient:
-#         raise HTTPException(status_code=404, detail="Patient not found")
-#     return patient
+
+@app.get("/api/users/{mrn}", response_model=UserBundle, tags=["users"])
+def get_user_bundle(mrn: str):
+    users = list_all_users_from_ehr()
+    user = next((u for u in users if u.mrn == mrn), None)
+    if not user:
+        raise HTTPException(status_code=404, detail="User not found")
+    
+
+    # --- Fill these with your real values ---
+    ehr_text = ""  # e.g., pre-rendered or generated EHR narrative
+    audio_bytes = b""  # e.g., open('sample.wav','rb').read()
+    audio_mime = "audio/wav"  # pick one of the allowed types
+    transcript_text = ""  # e.g., ASR transcript of the audio
+    # ---------------------------------------
+
+    return UserBundle(
+        user=user,
+        ehr=ehr_text,
+        audio_content=audio_bytes,
+        audio_mime_type=audio_mime,
+        transcript=transcript_text,
+    )
 
 
 # @app.get("/api/recommendations", response_model=Recommendation, tags=["copilot"])
