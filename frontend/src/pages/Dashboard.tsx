@@ -12,7 +12,7 @@ export default function Dashboard() {
   
   // Pagination state
   const [currentPage, setCurrentPage] = useState(1)
-  const [recordsPerPage, setRecordsPerPage] = useState(25)
+  const [recordsPerPage, setRecordsPerPage] = useState(10)
 
   useEffect(() => {
     setLoading(true)
