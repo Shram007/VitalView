@@ -62,7 +62,8 @@
         "normalRange": "<200 mg/dL",
         "date": "2024-01-10"
       }
-    ]
+    ],
+    "chief_complaint": "Tingling sensation in feet"
   },
   {
     "demographics": {
@@ -127,7 +128,8 @@
         "normalRange": "<100 IU/mL",
         "date": "2023-10-20"
       }
-    ]
+    ],
+    "chief_complaint": "Chest tightness with exercise"
   },
   {
     "demographics": {
@@ -185,7 +187,8 @@
         "normalRange": "30-100 ng/mL",
         "date": "2024-03-05"
       }
-    ]
+    ],
+    "chief_complaint": "Feeling sad and hopeless for weeks"
   },
   {
     "demographics": {
@@ -255,7 +258,8 @@
         "normalRange": ">40 mg/dL",
         "date": "2024-01-20"
       }
-    ]
+    ],
+    "chief_complaint": "Blood pressure readings at home are elevated"
   },
   {
     "demographics": {
@@ -313,7 +317,8 @@
         "normalRange": "Normal",
         "date": "2024-02-28"
       }
-    ]
+    ],
+    "chief_complaint": "Chest pain that might be reflux"
   },
   {
     "demographics": {
@@ -371,7 +376,8 @@
         "normalRange": "0.8-1.8 ng/dL",
         "date": "2024-03-12"
       }
-    ]
+    ],
+    "chief_complaint": "Heart palpitations"
   },
   {
     "demographics": {
@@ -441,7 +447,8 @@
         "normalRange": "0.7-1.3 mg/dL",
         "date": "2024-01-08"
       }
-    ]
+    ],
+    "chief_complaint": "Blood pressure readings at home are elevated"
   },
   {
     "demographics": {
@@ -499,7 +506,8 @@
         "normalRange": "15-150 ng/mL",
         "date": "2024-02-20"
       }
-    ]
+    ],
+    "chief_complaint": "Frequent urination and thirst"
   },
   {
     "demographics": {
@@ -570,7 +578,8 @@
         "normalRange": "<30 mg/g",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Slow healing wound on foot"
   },
   {
     "demographics": {
@@ -634,7 +643,8 @@
         "normalRange": "Normal",
         "date": "2024-02-15"
       }
-    ]
+    ],
+    "chief_complaint": "Feeling sad and hopeless for weeks"
   },
   {
     "demographics": {
@@ -698,7 +708,8 @@
         "normalRange": "<20 mm/hr",
         "date": "2024-01-25"
       }
-    ]
+    ],
+    "chief_complaint": "Pain medication not helping enough"
   },
   {
     "demographics": {
@@ -756,7 +767,8 @@
         "normalRange": "Normal",
         "date": "2024-02-18"
       }
-    ]
+    ],
+    "chief_complaint": "Health maintenance checkup"
   },
   {
     "demographics": {
@@ -827,7 +839,8 @@
         "normalRange": ">55%",
         "date": "2024-03-08"
       }
-    ]
+    ],
+    "chief_complaint": "Headaches and dizziness"
   },
   {
     "demographics": {
@@ -891,7 +904,8 @@
         "normalRange": "30-100 ng/mL",
         "date": "2024-01-30"
       }
-    ]
+    ],
+    "chief_complaint": "Shortness of breath climbing stairs"
   },
   {
     "demographics": {
@@ -949,7 +963,8 @@
         "normalRange": "Normal",
         "date": "2024-02-22"
       }
-    ]
+    ],
+    "chief_complaint": "Medication isn't working as well"
   },
   {
     "demographics": {
@@ -1020,7 +1035,8 @@
         "normalRange": "<100 mg/dL",
         "date": "2024-03-10"
       }
-    ]
+    ],
+    "chief_complaint": "Tingling sensation in feet"
   },
   {
     "demographics": {
@@ -1078,7 +1094,8 @@
         "normalRange": "Normal",
         "date": "2024-01-12"
       }
-    ]
+    ],
+    "chief_complaint": "Skin rash after new medication"
   },
   {
     "demographics": {
@@ -1148,7 +1165,8 @@
         "normalRange": "300-900 pg/mL",
         "date": "2024-02-25"
       }
-    ]
+    ],
+    "chief_complaint": "Medication side effects - fatigue"
   },
   {
     "demographics": {
@@ -1212,7 +1230,8 @@
         "normalRange": "0.7-1.3 mg/dL",
         "date": "2024-03-15"
       }
-    ]
+    ],
+    "chief_complaint": "Persistent headaches for 2 weeks"
   },
   {
     "demographics": {
@@ -1276,7 +1295,8 @@
         "normalRange": "11.0-15.0 g/dL",
         "date": "2024-01-28"
       }
-    ]
+    ],
+    "chief_complaint": "Routine prenatal checkup"
   },
   {
     "demographics": {
@@ -1346,7 +1366,8 @@
         "normalRange": ">90 mL/min/1.73m\u00b2",
         "date": "2024-02-05"
       }
-    ]
+    ],
+    "chief_complaint": "Blood pressure readings at home are elevated"
   },
   {
     "demographics": {
@@ -1411,7 +1432,8 @@
         "normalRange": ">-1.0",
         "date": "2023-08-15"
       }
-    ]
+    ],
+    "chief_complaint": "Hair loss and dry skin"
   },
   {
     "demographics": {
@@ -1476,7 +1498,8 @@
         "normalRange": "Negative",
         "date": "2023-04-20"
       }
-    ]
+    ],
+    "chief_complaint": "Chest tightness with exercise"
   },
   {
     "demographics": {
@@ -1546,7 +1569,8 @@
         "normalRange": "30-100 ng/mL",
         "date": "2024-02-12"
       }
-    ]
+    ],
+    "chief_complaint": "Difficulty remembering medications"
   },
   {
     "demographics": {
@@ -1610,7 +1634,8 @@
         "normalRange": "Normal",
         "date": "2024-03-05"
       }
-    ]
+    ],
+    "chief_complaint": "Acid taste in mouth at night"
   },
   {
     "demographics": {
@@ -1674,7 +1699,8 @@
         "normalRange": "Normal",
         "date": "2024-02-28"
       }
-    ]
+    ],
+    "chief_complaint": "Severe headache with nausea"
   },
   {
     "demographics": {
@@ -1744,7 +1770,8 @@
         "normalRange": "0.8-2.0 ng/mL",
         "date": "2024-03-12"
       }
-    ]
+    ],
+    "chief_complaint": "Abdominal pain after eating"
   },
   {
     "demographics": {
@@ -1802,7 +1829,8 @@
         "normalRange": "Normal",
         "date": "2024-01-22"
       }
-    ]
+    ],
+    "chief_complaint": "Difficulty sleeping and mood changes"
   },
   {
     "demographics": {
@@ -1866,7 +1894,8 @@
         "normalRange": "Normal",
         "date": "2024-02-14"
       }
-    ]
+    ],
+    "chief_complaint": "Memory lapses and confusion"
   },
   {
     "demographics": {
@@ -1930,7 +1959,8 @@
         "normalRange": "Normal",
         "date": "2024-03-18"
       }
-    ]
+    ],
+    "chief_complaint": "Abdominal pain after eating"
   },
   {
     "demographics": {
@@ -1994,7 +2024,8 @@
         "normalRange": "<3 mg/L",
         "date": "2024-01-30"
       }
-    ]
+    ],
+    "chief_complaint": "Difficulty opening jars and bottles"
   },
   {
     "demographics": {
@@ -2052,7 +2083,8 @@
         "normalRange": "Normal",
         "date": "2024-03-08"
       }
-    ]
+    ],
+    "chief_complaint": "Feeling sad and hopeless for weeks"
   },
   {
     "demographics": {
@@ -2123,7 +2155,8 @@
         "normalRange": "<200 mg/dL",
         "date": "2024-02-20"
       }
-    ]
+    ],
+    "chief_complaint": "Chest pressure with activity"
   },
   {
     "demographics": {
@@ -2187,7 +2220,8 @@
         "normalRange": "<30 IU/mL",
         "date": "2024-01-15"
       }
-    ]
+    ],
+    "chief_complaint": "Difficulty opening jars and bottles"
   },
   {
     "demographics": {
@@ -2257,7 +2291,8 @@
         "normalRange": "0.8-3.1 ng/mL",
         "date": "2023-08-20"
       }
-    ]
+    ],
+    "chief_complaint": "Excessive thirst and frequent urination"
   },
   {
     "demographics": {
@@ -2327,7 +2362,8 @@
         "normalRange": "<0.2 ng/mL",
         "date": "2024-02-08"
       }
-    ]
+    ],
+    "chief_complaint": "Blood pressure readings at home are elevated"
   },
   {
     "demographics": {
@@ -2392,7 +2428,8 @@
         "normalRange": "<25 ppb",
         "date": "2023-09-10"
       }
-    ]
+    ],
+    "chief_complaint": "Cough worse at night"
   },
   {
     "demographics": {
@@ -2462,7 +2499,8 @@
         "normalRange": "<30 mg/g",
         "date": "2024-03-14"
       }
-    ]
+    ],
+    "chief_complaint": "Medication side effects - fatigue"
   },
   {
     "demographics": {
@@ -2526,7 +2564,8 @@
         "normalRange": "Normal",
         "date": "2024-02-18"
       }
-    ]
+    ],
+    "chief_complaint": "Panic attacks getting more frequent"
   },
   {
     "demographics": {
@@ -2590,7 +2629,8 @@
         "normalRange": ">-1.0",
         "date": "2023-04-15"
       }
-    ]
+    ],
+    "chief_complaint": "Joint stiffness in the morning"
   },
   {
     "demographics": {
@@ -2648,7 +2688,8 @@
         "normalRange": "Normal",
         "date": "2024-03-10"
       }
-    ]
+    ],
+    "chief_complaint": "Loss of interest in daily activities"
   },
   {
     "demographics": {
@@ -2718,7 +2759,8 @@
         "normalRange": "<30 mg/g",
         "date": "2024-02-25"
       }
-    ]
+    ],
+    "chief_complaint": "Blood sugar levels have been running high"
   },
   {
     "demographics": {
@@ -2783,7 +2825,8 @@
         "normalRange": "Negative",
         "date": "2023-09-05"
       }
-    ]
+    ],
+    "chief_complaint": "Acid taste in mouth at night"
   },
   {
     "demographics": {
@@ -2847,7 +2890,8 @@
         "normalRange": "Normal",
         "date": "2024-03-15"
       }
-    ]
+    ],
+    "chief_complaint": "Back pain during pregnancy"
   },
   {
     "demographics": {
@@ -2917,7 +2961,8 @@
         "normalRange": "<70 mg/dL",
         "date": "2024-02-12"
       }
-    ]
+    ],
+    "chief_complaint": "Chest pressure with activity"
   },
   {
     "demographics": {
@@ -2975,7 +3020,8 @@
         "normalRange": "0.8-1.8 ng/dL",
         "date": "2024-01-28"
       }
-    ]
+    ],
+    "chief_complaint": "Fatigue and weight changes"
   },
   {
     "demographics": {
@@ -3033,7 +3079,8 @@
         "normalRange": "Normal",
         "date": "2024-03-20"
       }
-    ]
+    ],
+    "chief_complaint": "Irregular menstrual periods"
   },
   {
     "demographics": {
@@ -3103,7 +3150,8 @@
         "normalRange": "200-900 pg/mL",
         "date": "2024-02-05"
       }
-    ]
+    ],
+    "chief_complaint": "Medication side effects - fatigue"
   },
   {
     "demographics": {
@@ -3168,7 +3216,8 @@
         "normalRange": "Negative",
         "date": "2023-04-25"
       }
-    ]
+    ],
+    "chief_complaint": "Frequent urination and thirst"
   },
   {
     "demographics": {
@@ -3232,7 +3281,8 @@
         "normalRange": "Normal",
         "date": "2024-03-25"
       }
-    ]
+    ],
+    "chief_complaint": "Loss of interest in daily activities"
   },
   {
     "demographics": {
@@ -3303,7 +3353,8 @@
         "normalRange": "2.0-3.0",
         "date": "2024-03-28"
       }
-    ]
+    ],
+    "chief_complaint": "Blood pressure readings at home are elevated"
   },
   {
     "demographics": {
@@ -3361,7 +3412,8 @@
         "normalRange": "Negative",
         "date": "2024-02-14"
       }
-    ]
+    ],
+    "chief_complaint": "Medication refill and review"
   },
   {
     "demographics": {
@@ -3425,7 +3477,8 @@
         "normalRange": "Normal",
         "date": "2024-01-22"
       }
-    ]
+    ],
+    "chief_complaint": "Hot flashes and night sweats"
   },
   {
     "demographics": {
@@ -3489,7 +3542,8 @@
         "normalRange": "Normal",
         "date": "2024-03-12"
       }
-    ]
+    ],
+    "chief_complaint": "Headache pattern has changed"
   },
   {
     "demographics": {
@@ -3553,7 +3607,8 @@
         "normalRange": "<100 mg/dL",
         "date": "2024-02-28"
       }
-    ]
+    ],
+    "chief_complaint": "Shortness of breath climbing stairs"
   },
   {
     "demographics": {
@@ -3617,7 +3672,8 @@
         "normalRange": "Normal",
         "date": "2024-01-15"
       }
-    ]
+    ],
+    "chief_complaint": "Feeling sad and hopeless for weeks"
   },
   {
     "demographics": {
@@ -3687,7 +3743,8 @@
         "normalRange": "<30 mg/g",
         "date": "2024-03-18"
       }
-    ]
+    ],
+    "chief_complaint": "Excessive thirst and frequent urination"
   },
   {
     "demographics": {
@@ -3751,7 +3808,8 @@
         "normalRange": ">-1.0",
         "date": "2023-01-10"
       }
-    ]
+    ],
+    "chief_complaint": "Medication dose adjustment needed"
   },
   {
     "demographics": {
@@ -3809,7 +3867,8 @@
         "normalRange": "Negative",
         "date": "2023-08-25"
       }
-    ]
+    ],
+    "chief_complaint": "Heartburn after meals"
   },
   {
     "demographics": {
@@ -3867,7 +3926,8 @@
         "normalRange": "Normal",
         "date": "2024-03-08"
       }
-    ]
+    ],
+    "chief_complaint": "Medication isn't working as well"
   },
   {
     "demographics": {
@@ -3931,7 +3991,8 @@
         "normalRange": "0.7-1.3 mg/dL",
         "date": "2024-03-20"
       }
-    ]
+    ],
+    "chief_complaint": "Persistent cough for 3 weeks"
   },
   {
     "demographics": {
@@ -3989,7 +4050,8 @@
         "normalRange": "Normal",
         "date": "2024-02-10"
       }
-    ]
+    ],
+    "chief_complaint": "Health maintenance checkup"
   },
   {
     "demographics": {
@@ -4059,7 +4121,8 @@
         "normalRange": "0.7-1.3 mg/dL",
         "date": "2024-01-25"
       }
-    ]
+    ],
+    "chief_complaint": "Chest pressure with activity"
   },
   {
     "demographics": {
@@ -4123,7 +4186,8 @@
         "normalRange": "<30 mg/g",
         "date": "2024-03-15"
       }
-    ]
+    ],
+    "chief_complaint": "Tingling sensation in feet"
   },
   {
     "demographics": {
@@ -4181,7 +4245,8 @@
         "normalRange": "Normal",
         "date": "2024-02-28"
       }
-    ]
+    ],
+    "chief_complaint": "Loss of interest in daily activities"
   },
   {
     "demographics": {
@@ -4251,7 +4316,8 @@
         "normalRange": "30-100 ng/mL",
         "date": "2024-01-18"
       }
-    ]
+    ],
+    "chief_complaint": "Abdominal pain after eating"
   },
   {
     "demographics": {
@@ -4309,7 +4375,8 @@
         "normalRange": "<100 mg/dL",
         "date": "2024-03-22"
       }
-    ]
+    ],
+    "chief_complaint": "Persistent cough for 3 weeks"
   },
   {
     "demographics": {
@@ -4373,7 +4440,8 @@
         "normalRange": "Normal",
         "date": "2024-02-15"
       }
-    ]
+    ],
+    "chief_complaint": "Blood pressure readings at home are elevated"
   },
   {
     "demographics": {
@@ -4431,7 +4499,8 @@
         "normalRange": "Normal",
         "date": "2024-01-08"
       }
-    ]
+    ],
+    "chief_complaint": "Sports injury - knee pain"
   },
   {
     "demographics": {
@@ -4501,7 +4570,8 @@
         "normalRange": "0.6-1.1 mg/dL",
         "date": "2024-03-05"
       }
-    ]
+    ],
+    "chief_complaint": "Medication side effects - fatigue"
   },
   {
     "demographics": {
@@ -4565,7 +4635,8 @@
         "normalRange": "0.7-1.3 mg/dL",
         "date": "2024-02-20"
       }
-    ]
+    ],
+    "chief_complaint": "Blood sugar levels have been running high"
   },
   {
     "demographics": {
@@ -4635,7 +4706,8 @@
         "normalRange": "<100 mg/dL",
         "date": "2024-01-12"
       }
-    ]
+    ],
+    "chief_complaint": "Chest pressure with activity"
   },
   {
     "demographics": {
@@ -4693,7 +4765,8 @@
         "normalRange": "Normal",
         "date": "2024-03-18"
       }
-    ]
+    ],
+    "chief_complaint": "Skin rash after new medication"
   },
   {
     "demographics": {
@@ -4757,7 +4830,8 @@
         "normalRange": "Normal",
         "date": "2024-02-08"
       }
-    ]
+    ],
+    "chief_complaint": "Feeling sad and hopeless for weeks"
   },
   {
     "demographics": {
@@ -4815,7 +4889,8 @@
         "normalRange": "Negative",
         "date": "2023-07-12"
       }
-    ]
+    ],
+    "chief_complaint": "Heartburn after meals"
   },
   {
     "demographics": {
@@ -4873,7 +4948,8 @@
         "normalRange": "0.8-1.8 ng/dL",
         "date": "2024-01-30"
       }
-    ]
+    ],
+    "chief_complaint": "Heart palpitations"
   },
   {
     "demographics": {
@@ -4943,7 +5019,8 @@
         "normalRange": "0.7-1.3 mg/dL",
         "date": "2024-02-25"
       }
-    ]
+    ],
+    "chief_complaint": "Blood pressure readings at home are elevated"
   },
   {
     "demographics": {
@@ -5007,7 +5084,8 @@
         "normalRange": "Normal",
         "date": "2024-03-12"
       }
-    ]
+    ],
+    "chief_complaint": "Chest pressure with activity"
   },
   {
     "demographics": {
@@ -5065,7 +5143,8 @@
         "normalRange": "Normal",
         "date": "2024-01-20"
       }
-    ]
+    ],
+    "chief_complaint": "Panic attacks getting more frequent"
   },
   {
     "demographics": {
@@ -5135,7 +5214,8 @@
         "normalRange": "<30 mg/g",
         "date": "2024-02-18"
       }
-    ]
+    ],
+    "chief_complaint": "Excessive thirst and frequent urination"
   },
   {
     "demographics": {
@@ -5199,7 +5279,8 @@
         "normalRange": "Normal",
         "date": "2024-03-10"
       }
-    ]
+    ],
+    "chief_complaint": "Abdominal pain after eating"
   },
   {
     "demographics": {
@@ -5257,7 +5338,8 @@
         "normalRange": "Normal",
         "date": "2024-02-15"
       }
-    ]
+    ],
+    "chief_complaint": "Difficulty sleeping and low energy"
   },
   {
     "demographics": {
@@ -5303,7 +5385,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Routine health screening"
   },
   {
     "demographics": {
@@ -5349,7 +5432,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Health maintenance checkup"
   },
   {
     "demographics": {
@@ -5395,7 +5479,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Annual physical exam"
   },
   {
     "demographics": {
@@ -5441,7 +5526,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Annual physical exam"
   },
   {
     "demographics": {
@@ -5487,7 +5573,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Annual physical exam"
   },
   {
     "demographics": {
@@ -5533,7 +5620,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Medication refill and review"
   },
   {
     "demographics": {
@@ -5579,7 +5667,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Preventive care visit"
   },
   {
     "demographics": {
@@ -5625,7 +5714,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Routine health screening"
   },
   {
     "demographics": {
@@ -5671,7 +5761,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Medication refill and review"
   },
   {
     "demographics": {
@@ -5717,7 +5808,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Annual physical exam"
   },
   {
     "demographics": {
@@ -5763,7 +5855,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Medication refill and review"
   },
   {
     "demographics": {
@@ -5809,7 +5902,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Medication refill and review"
   },
   {
     "demographics": {
@@ -5855,7 +5949,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Annual physical exam"
   },
   {
     "demographics": {
@@ -5901,7 +5996,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Routine health screening"
   },
   {
     "demographics": {
@@ -5947,7 +6043,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Annual physical exam"
   },
   {
     "demographics": {
@@ -5993,7 +6090,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Routine health screening"
   },
   {
     "demographics": {
@@ -6039,7 +6137,8 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Medication refill and review"
   },
   {
     "demographics": {
@@ -6085,6 +6184,7 @@
         "normalRange": "Normal",
         "date": "2024-03-01"
       }
-    ]
+    ],
+    "chief_complaint": "Health maintenance checkup"
   }
 ]
