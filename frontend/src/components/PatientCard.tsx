@@ -1,14 +1,19 @@
 import type { Patient } from '../lib/types'
 import { formatISODate } from '../lib/api'
 
-export default function PatientCard({ patient }: { patient: Patient }) {
+interface PatientCardProps {
+  patient: Patient
+  onClick: () => void
+}
+
+export default function PatientCard({ patient, onClick }: PatientCardProps) {
   // Extract MRN and phone from notes (without address)
   const notes = patient.notes || ''
   const mrn = patient.id
   const phone = notes.includes('Phone:') ? notes.split('Phone:')[1]?.split('•')[0]?.trim() : ''
   
   return (
-    <div className="card patient-card-ultra-sleek">
+    <div className="card patient-card-ultra-sleek" onClick={onClick}>
       <div className="card-header-sleek">
         <div className="header-content">
           <div className="patient-name-sleek">{patient.name}</div>

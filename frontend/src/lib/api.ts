@@ -1,4 +1,4 @@
-import type { HealthResponse, Patient, SearchResponse, Recommendation } from './types'
+import type { HealthResponse, Patient, SearchResponse, Recommendation, RichPatient } from './types'
 
 const API_BASE = '/api'
 
@@ -25,6 +25,25 @@ export async function loadLocalPatients(): Promise<Patient[]> {
     console.error('Error loading local patient data:', error)
     throw error
   }
+}
+
+// Load raw patient data for modal display
+export async function loadRichPatientData(): Promise<RichPatient[]> {
+  try {
+    const response = await fetch('/data/us_patients_100.json')
+    if (!response.ok) {
+      throw new Error(`Failed to load patient data: ${response.status}`)
+    }
+    return await response.json()
+  } catch (error) {
+    console.error('Error loading rich patient data:', error)
+    throw error
+  }
+}
+
+// Get rich patient data by MRN
+export function getRichPatientByMRN(patients: RichPatient[], mrn: string): RichPatient | null {
+  return patients.find(p => p.demographics.mrn === mrn) || null
 }
 
 // Search patients in local data
