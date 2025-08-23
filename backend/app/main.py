@@ -2,7 +2,7 @@ from typing import List
 from fastapi import FastAPI, HTTPException, Query
 from .models import HealthResponse, UsersPage, UserModel
 from .data import paginate_list, list_all_users_from_ehr
-
+from typing import Union
 
 
 app = FastAPI(
@@ -21,9 +21,9 @@ def health():
 
 
 @app.get(
-    "/api/patients",
+    "/api/users",
     response_model=Union[List[UserModel], UsersPage],
-    tags=["patients"]
+    tags=["users"]
 )
 def list_users(
     page: int | None = Query(default=None, ge=1, description="If provided, returns a paginated envelope."),
