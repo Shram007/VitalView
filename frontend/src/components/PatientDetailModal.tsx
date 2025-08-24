@@ -51,9 +51,23 @@ export default function PatientDetailModal({ patient, richPatient, isOpen, onClo
   }
 
   // Mock transcript content - in real app this would come from the backend
-  const transcriptContent = "Patient consultation transcript will appear here. This is a sample transcript of the doctor-patient conversation including symptoms, diagnosis, and treatment plan."
+  const transcriptContent = `Patient name is John Smith, male, forty-five years old, date of birth March fifteenth, nineteen seventy-nine.
 
-  return (
+His chief complaint today is tingling sensation in his feet. This raises concern for possible diabetic peripheral neuropathy, though other causes such as vitamin B12 deficiency, thyroid disease, or vascular issues should be kept in mind.
+
+Relevant history includes type two diabetes mellitus and hypertension. For diabetes, he is currently taking Metformin five hundred milligrams twice daily. His most recent hemoglobin A1c, from January tenth twenty twenty-four, was seven point two percent, which is above the recommended target of less than seven percent. For hypertension, he is on Lisinopril ten milligrams daily. His most recent blood pressure, on January fifteenth, was one forty-two over eighty-eight, which is slightly elevated.
+
+His weight is one hundred eighty-five pounds, height seventy inches, with a body mass index around twenty-six point five. Heart rate seventy-eight beats per minute, temperature ninety-eight point four Fahrenheit.
+
+Past visits include a hypertension medication adjustment on January first twenty twenty-four with Dr. Johnson, and a diabetes follow-up on November fifteenth twenty twenty-three with Dr. Smith.
+
+His allergies are penicillin and shellfish.
+
+Laboratory results show cholesterol at one ninety-five milligrams per deciliter, within acceptable but borderline range.
+
+Overall, this patient has suboptimally controlled diabetes and blood pressure, and now presents with symptoms consistent with neuropathy. For the upcoming visit, consider a diabetic foot exam, labs for vitamin B12, thyroid function, and urine microalbumin, as well as discussion of tighter glucose and blood pressure management, and possible adjustment of therapy.`
+
+    return (
     <div className="modal-overlay" onClick={onClose}>
       <div className="modal-content-wide" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
