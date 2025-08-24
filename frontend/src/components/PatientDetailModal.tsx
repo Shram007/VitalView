@@ -51,7 +51,7 @@ export default function PatientDetailModal({ patient, richPatient, isOpen, onClo
   }
 
   // Mock transcript content - in real app this would come from the backend
-  const transcriptContent = richPatient?.transcript || "Patient consultation transcript will appear here. This is a sample transcript of the doctor-patient conversation including symptoms, diagnosis, and treatment plan."
+  const transcriptContent = "Patient consultation transcript will appear here. This is a sample transcript of the doctor-patient conversation including symptoms, diagnosis, and treatment plan."
 
   return (
     <div className="modal-overlay" onClick={onClose}>
