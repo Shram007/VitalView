@@ -10,6 +10,7 @@ interface PatientDetailModalProps {
 }
 
 export default function PatientDetailModal({ patient, richPatient, isOpen, onClose }: PatientDetailModalProps) {
+  const [showTranscript, setShowTranscript] = useState<boolean>(false)
   const [audioUrl, setAudioUrl] = useState<string>('')
   
   // Mock checklist items (in a real app, this would come from the backend)
@@ -40,11 +41,17 @@ export default function PatientDetailModal({ patient, richPatient, isOpen, onClo
     ))
   }
 
-  const handleAudioPlay = () => {
-    // In a real app, this would fetch audio from the backend
-    // For now, we'll use a placeholder
-    setAudioUrl('https://www.soundjay.com/misc/sounds/bell-ringing-05.wav')
+  const handleReadTranscript = () => {
+    setShowTranscript(!showTranscript)
   }
+
+  const handleAudioPlay = () => {
+    // Use the Test.mp3 file from the public/audio directory
+    setAudioUrl('audio/Test.mp3')
+  }
+
+  // Mock transcript content - in real app this would come from the backend
+  const transcriptContent = richPatient?.transcript || "Patient consultation transcript will appear here. This is a sample transcript of the doctor-patient conversation including symptoms, diagnosis, and treatment plan."
 
   return (
     <div className="modal-overlay" onClick={onClose}>
@@ -192,9 +199,9 @@ export default function PatientDetailModal({ patient, richPatient, isOpen, onClo
             )}
           </div>
 
-          {/* Right Side - Checklist & Audio */}
+          {/* Right Side - Checklist & Transcript */}
           <div className="checklist-audio-section">
-            <h3 className="section-title">Checklist & Audio</h3>
+            <h3 className="section-title">Checklist & Media</h3>
             
             <div className="checklist-container">
               <h4>Patient Care Checklist</h4>
@@ -219,15 +226,30 @@ export default function PatientDetailModal({ patient, richPatient, isOpen, onClo
               </div>
             </div>
 
-            <div className="audio-section">
-              <h4>Voice Message</h4>
-              <div className="audio-player">
-                <button 
-                  className="audio-play-btn"
-                  onClick={handleAudioPlay}
-                >
-                  🎵 Play Voice Message
-                </button>
+            <div className="transcript-section">
+              <h4>Consultation Transcript & Voice</h4>
+              <div className="transcript-container">
+                <div className="button-group">
+                  <button 
+                    className="transcript-btn"
+                    onClick={handleReadTranscript}
+                  >
+                    📝 {showTranscript ? 'Hide' : 'Read'} Transcription
+                  </button>
+                  <button 
+                    className="voice-btn"
+                    onClick={handleAudioPlay}
+                  >
+                    🎵 Play Voice Message
+                  </button>
+                </div>
+                {showTranscript && (
+                  <div className="transcript-box">
+                    <div className="transcript-content">
+                      {transcriptContent}
+                    </div>
+                  </div>
+                )}
                 {audioUrl && (
                   <audio controls className="audio-element">
                     <source src={audioUrl} type="audio/wav" />
