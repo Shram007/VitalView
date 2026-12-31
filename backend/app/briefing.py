@@ -2,7 +2,7 @@
 
 import os
 import re
-from typing import Any, Dict, List
+from typing import Any
 
 import httpx
 
@@ -34,7 +34,7 @@ def _numbers(text: str) -> set:
     return {float(number) for number in re.findall(r"\d+(?:\.\d+)?", text)}
 
 
-def ungrounded(text: str, record: Dict[str, Any]) -> List[str]:
+def ungrounded(text: str, record: dict[str, Any]) -> list[str]:
     """Numbers and medicines in the text that this chart doesn't have."""
     chart = clinical_text(record)
     numbers = [f"{number:g}" for number in sorted(_numbers(text) - _numbers(chart))]
@@ -43,7 +43,7 @@ def ungrounded(text: str, record: Dict[str, Any]) -> List[str]:
     return numbers + medicines
 
 
-def _output_text(response: Dict[str, Any]) -> str:
+def _output_text(response: dict[str, Any]) -> str:
     parts = [
         part.get("text", "")
         for item in response.get("output", [])
@@ -54,11 +54,11 @@ def _output_text(response: Dict[str, Any]) -> str:
     return " ".join("".join(parts).split())
 
 
-def split_sentences(text: str) -> List[str]:
+def split_sentences(text: str) -> list[str]:
     return [sentence for sentence in re.split(r"(?<=[.!?])\s+(?=[A-Z])", text.strip()) if sentence]
 
 
-def write_briefing(record: Dict[str, Any]) -> List[str]:
+def write_briefing(record: dict[str, Any]) -> list[str]:
     body = {
         "model": model_name(),
         "instructions": INSTRUCTIONS,

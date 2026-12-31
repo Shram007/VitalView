@@ -9,6 +9,7 @@
     "typecheck": "tsc",
     "test": "node --test \"src/**/*.test.ts\"",
     "build": "vite build",
+    "build:backend": "vite build --mode backend --outDir dist-backend",
     "preview": "node e2e/serve.mjs",
     "e2e": "playwright test"
   },

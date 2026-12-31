@@ -1,9 +1,10 @@
-from typing import Any, Dict, List, Optional, Union
+from typing import Any
 
 from fastapi import FastAPI, HTTPException, Query, Response
 
 from . import briefing, speech
-from .data import find_record, list_users as all_users, paginate_list
+from .data import find_record, paginate_list
+from .data import list_users as all_users
 from .models import AiBriefing, HealthResponse, SpeechRequest, UserBundle, UserModel, UsersPage
 
 app = FastAPI(
@@ -30,9 +31,9 @@ def health():
     )
 
 
-@app.get("/api/users", response_model=Union[UsersPage, List[UserModel]], tags=["users"])
+@app.get("/api/users", response_model=UsersPage | list[UserModel], tags=["users"])
 def list_users(
-    page: Optional[int] = Query(default=None, ge=1, description="Give a page to get a paginated envelope."),
+    page: int | None = Query(default=None, ge=1, description="Give a page to get a paginated envelope."),
     page_size: int = Query(default=25, ge=1, le=500, description="Used with 'page'."),
 ):
     users = all_users()
@@ -42,7 +43,7 @@ def list_users(
     return UsersPage(items=items, meta=meta)
 
 
-def record_or_404(mrn: str) -> Dict[str, Any]:
+def record_or_404(mrn: str) -> dict[str, Any]:
     record = find_record(mrn)
     if record is None:
         raise HTTPException(status_code=404, detail="Patient not found")

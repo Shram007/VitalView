@@ -4,3 +4,6 @@ pythonpath = ["."]
 
 [tool.ruff]
 line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
