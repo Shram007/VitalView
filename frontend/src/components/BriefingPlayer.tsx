@@ -7,6 +7,7 @@ import { PlayIcon, StopIcon } from './icons'
 interface Props {
   lines: Line[]
   note: string
+  silentNote: string
   status: SpeakerStatus
   activeId: string | null
   onSay: (lines: Line[]) => void
@@ -16,7 +17,7 @@ interface Props {
 
 const roundUpToFive = (seconds: number) => Math.ceil(seconds / 5) * 5
 
-export default function BriefingPlayer({ lines, note, status, activeId, onSay, onStop, onShowSource }: Props) {
+export default function BriefingPlayer({ lines, note, silentNote, status, activeId, onSay, onStop, onShowSource }: Props) {
   const speaking = status === 'speaking'
   return (
     <section className="panel briefing" aria-labelledby="briefing-title">
@@ -29,7 +30,7 @@ export default function BriefingPlayer({ lines, note, status, activeId, onSay, o
           <p className="muted">About {roundUpToFive(speakingSeconds(lines))} seconds. Tap a line to hear it from there.</p>
         </div>
       </div>
-      {status === 'silent' && <p className="notice" role="status">This browser has no voice to read with. The whole briefing is written below.</p>}
+      {status === 'silent' && <p className="notice" role="status">{silentNote}</p>}
       <ol className="lines">
         {lines.map((line, index) => (
           <li key={line.id} className={line.id === activeId ? 'line line-active' : 'line'} aria-current={line.id === activeId || undefined}>

@@ -1,4 +1,4 @@
-from typing import Any, Dict, List, Optional
+from typing import Any
 
 from pydantic import BaseModel, Field
 
@@ -7,7 +7,7 @@ class HealthResponse(BaseModel):
     status: str
     service: str
     version: str
-    ai: Optional[str] = Field(default=None, description="The model that writes briefings, when a key is set.")
+    ai: str | None = Field(default=None, description="The model that writes briefings, when a key is set.")
     voice: bool = Field(default=False, description="Whether ElevenLabs can read briefings aloud.")
 
 
@@ -31,18 +31,18 @@ class PageMeta(BaseModel):
 
 
 class UsersPage(BaseModel):
-    items: List[UserModel]
+    items: list[UserModel]
     meta: PageMeta
 
 
 class UserBundle(BaseModel):
     user: UserModel
-    record: Dict[str, Any]
+    record: dict[str, Any]
 
 
 class AiBriefing(BaseModel):
     model: str
-    sentences: List[str]
+    sentences: list[str]
 
 
 class SpeechRequest(BaseModel):

@@ -66,6 +66,7 @@ export default function PatientPage({ record, knownMedicines, backend }: Props) 
           <BriefingPlayer
             lines={byAi ?? byRules}
             note={byAi ? `Written by ${backend?.ai}. Its numbers and medicines were matched to the chart; read it against the chart yourself.` : BY_RULES}
+            silentNote={`${backend?.voice ? 'The voice could not be played.' : 'This browser has no voice to read with.'} The whole briefing is written below.`}
             status={status}
             activeId={activeId}
             onSay={say}

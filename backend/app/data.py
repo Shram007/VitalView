@@ -1,7 +1,7 @@
 import json
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any
 
 from .models import PageMeta, UserModel
 
@@ -10,20 +10,20 @@ PATIENTS_PATH = Path(__file__).resolve().parents[2] / "data" / "patients.json"
 
 
 @lru_cache
-def load_records() -> List[Dict[str, Any]]:
+def load_records() -> list[dict[str, Any]]:
     """The made-up charts, in order."""
     return json.loads(PATIENTS_PATH.read_text(encoding="utf-8"))
 
 
-def find_record(mrn: str) -> Optional[Dict[str, Any]]:
+def find_record(mrn: str) -> dict[str, Any] | None:
     return next((r for r in load_records() if r["demographics"]["mrn"] == mrn), None)
 
 
-def list_users() -> List[UserModel]:
+def list_users() -> list[UserModel]:
     return [UserModel(**record["demographics"]) for record in load_records()]
 
 
-def paginate_list(items: List[Any], page: int, page_size: int) -> Tuple[List[Any], PageMeta]:
+def paginate_list(items: list[Any], page: int, page_size: int) -> tuple[list[Any], PageMeta]:
     total = len(items)
     pages = max((total + page_size - 1) // page_size, 1)
     page = max(min(page, pages), 1)  # clamp
@@ -39,7 +39,7 @@ def paginate_list(items: List[Any], page: int, page_size: int) -> Tuple[List[Any
     return items[start : start + page_size], meta
 
 
-def clinical_text(record: Dict[str, Any]) -> str:
+def clinical_text(record: dict[str, Any]) -> str:
     """The chart as plain text for a model, without anything that says who the patient is.
 
     Left out: name, record number, date of birth, phone, address and provider names.
