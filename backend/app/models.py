@@ -1,10 +1,15 @@
-from typing import List, Literal
-from pydantic import BaseModel
+from typing import Any
+
+from pydantic import BaseModel, Field
+
 
 class HealthResponse(BaseModel):
     status: str
     service: str
     version: str
+    ai: str | None = Field(default=None, description="The model that writes briefings, when a key is set.")
+    voice: bool = Field(default=False, description="Whether ElevenLabs can read briefings aloud.")
+
 
 class UserModel(BaseModel):
     name: str
@@ -15,6 +20,7 @@ class UserModel(BaseModel):
     phone: str
     address: str
 
+
 class PageMeta(BaseModel):
     total: int
     page: int
@@ -23,18 +29,21 @@ class PageMeta(BaseModel):
     has_next: bool
     has_prev: bool
 
+
 class UsersPage(BaseModel):
-    items: List[UserModel]
+    items: list[UserModel]
     meta: PageMeta
 
-class SearchUsersResponse(BaseModel):
-    query: str
-    results: List[UserModel]
 
 class UserBundle(BaseModel):
     user: UserModel
-    ehr: str
-    # FastAPI will emit this as base64 in JSON
-    audio_content: bytes
-    audio_mime_type: Literal["audio/wav", "audio/mpeg", "audio/mp4", "audio/ogg"] = "audio/wav"
-    transcript: str
+    record: dict[str, Any]
+
+
+class AiBriefing(BaseModel):
+    model: str
+    sentences: list[str]
+
+
+class SpeechRequest(BaseModel):
+    text: str = Field(min_length=1, max_length=2000)

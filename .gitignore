@@ -3,6 +3,7 @@ node_modules/
 frontend/node_modules/
 dist/
 dist-ssr/
+dist-backend/
 
 # Python
 backend/.venv/
@@ -13,3 +14,9 @@ __pycache__/
 # OS/editor
 .DS_Store
 .vscode/
+
+# Test runs
+frontend/test-results/
+frontend/playwright-report/
+.pytest_cache/
+.ruff_cache/
