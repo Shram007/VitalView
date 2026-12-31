@@ -75,10 +75,18 @@ export function outsideRangeLines(record: PatientRecord): Line[] {
 
 function insideRangeLine(record: PatientRecord): Line[] {
   const names = record.labResults.filter((lab) => labStatus(lab) === 'inside').map((lab) => lab.test)
+<<<<<<< HEAD
   if (!bloodPressureIsAbove(record.vitals.bloodPressure)) names.unshift(`blood pressure at ${record.vitals.bloodPressure}`)
   if (!names.length) return []
   const text = `In range: ${joinWords(names)}.`
   return [line('inside', text, record.labResults.length ? 'labs' : 'vitals', text.replace(/(\d+)\/(\d+)/, '$1 over $2'))]
+=======
+  const source = names.length ? 'labs' : 'vitals'
+  if (!bloodPressureIsAbove(record.vitals.bloodPressure)) names.unshift(`blood pressure at ${record.vitals.bloodPressure}`)
+  if (!names.length) return []
+  const text = `In range: ${joinWords(names)}.`
+  return [line('inside', text, source, text.replace(/(\d+)\/(\d+)/, '$1 over $2'))]
+>>>>>>> feat/working-demo
 }
 
 /** The whole briefing. Every sentence is built from chart fields by fixed rules, and says which part it read. */
