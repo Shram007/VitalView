@@ -10,7 +10,14 @@ from app.main import app
 
 JOHN = "MRN001234"
 KEYS = ("OPENAI_API_KEY", "OPENAI_MODEL", "ELEVENLABS_API_KEY", "ELEVENLABS_VOICE_ID")
+<<<<<<< HEAD
 GOOD = "The patient is here for tingling feet. Blood pressure was 142/88 on January 15, 2024. They take Metformin 500mg twice daily."
+=======
+GOOD = (
+    "The patient is here for tingling feet. Blood pressure was 142/88 on January 15, 2024. "
+    "They take Metformin 500mg twice daily."
+)
+>>>>>>> feat/working-demo
 
 client = TestClient(app)
 
