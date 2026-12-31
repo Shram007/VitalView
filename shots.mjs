@@ -24,10 +24,10 @@ for (const [name, engine, use] of sizes) {
     await shot('2-patient')
   } else {
     await page.addInitScript(() => {
-      Object.defineProperty(window, 'speechSynthesis', { value: { speak(w) { setTimeout(() => { w.onstart?.(); if (!/^Blood/.test(w.text)) w.onend?.() }, 0) }, cancel() {} } })
+      Object.defineProperty(window, 'speechSynthesis', { value: { speak(w) { setTimeout(() => { w.onstart?.(); if (!/^Peak/.test(w.text)) w.onend?.() }, 0) }, cancel() {} } })
       window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t } }
     })
-    await page.goto(base + '?a#/patient/MRN001234'); await page.waitForTimeout(500)
+    await page.goto(base + '?a#/patient/MRN002345'); await page.waitForTimeout(500)
     await page.getByRole('button', { name: 'Play the briefing' }).click(); await page.waitForTimeout(400)
     await shot('2-briefing')
     await page.screenshot({ path: `${out}/2-briefing-full-${name}.png`, fullPage: true })
