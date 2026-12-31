@@ -1,0 +1,38 @@
+name: shots
+on: { push: { branches: [tmp/vital-view-shots] } }
+permissions: { contents: write }
+concurrency: { group: shots, cancel-in-progress: true }
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    strategy: { fail-fast: false, matrix: { python: ["3.10", "3.13"] } }
+    defaults: { run: { working-directory: backend } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "${{ matrix.python }}" }
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: python -m pytest -q
+  page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
+      - run: |
+          mkdir -p shots; cd frontend; set -o pipefail; F=../shots/log.txt; : > $F
+          npm ci 2>&1 | tail -5
+          for c in "npm audit" "npm run typecheck" "npm test" "npm run build"; do echo "== $c" >> $F; $c >> $F 2>&1 || echo "FAILED $c" >> $F; done
+          npx playwright install --with-deps chromium webkit > /dev/null
+          echo "== e2e" >> $F; CI=1 npm run e2e 2>&1 | sed 's/\x1b\[[0-9;]*m//g' >> $F || echo "FAILED e2e" >> $F
+          node ../shots.mjs after >> $F 2>&1 || echo "FAILED shots" >> $F
+      - if: ${{ !contains(github.event.head_commit.message, 'no-before') }}
+        run: |
+          git worktree add /tmp/old 939501b; cd /tmp/old/frontend; npm ci 2>&1 | tail -2; npx vite build
+          rm -rf $GITHUB_WORKSPACE/frontend/dist-old; mv dist $GITHUB_WORKSPACE/frontend/dist-old
+          cd $GITHUB_WORKSPACE/frontend; node ../shots.mjs before >> ../shots/log.txt 2>&1 || echo "FAILED before" >> ../shots/log.txt
+      - run: |
+          git config user.name shots; git config user.email shots@users.noreply.github.com
+          git add -f shots; git commit -qm "shots [skip ci]"; git push
