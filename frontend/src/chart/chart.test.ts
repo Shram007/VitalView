@@ -99,15 +99,12 @@ test('every number in a briefing is a number in the chart', () => {
   }
 })
 
-<<<<<<< HEAD
-=======
 test('a line about blood pressure alone points to the vitals', () => {
   const inside = buildBriefing(named('Maria Rodriguez')).at(-1)!
   assert.deepEqual([inside.text, inside.source], ['In range: blood pressure at 118/76.', 'vitals'])
   assert.equal(buildBriefing(john).at(-1)!.source, 'labs')
 })
 
->>>>>>> feat/working-demo
 test('units, dates and abbreviations are spelled out for the voice', () => {
   assert.equal(spoken('LDL was 145 mg/dL on Jan 20, 2024.'), 'LDL was 145 milligrams per deciliter on January 20, 2024.')
   assert.equal(spoken('T-score was -1.2. Take 10mg.'), 'T-score was minus 1.2. Take 10 milligrams.')

@@ -17,11 +17,8 @@ export function useSpeaker(makeAudio?: MakeAudio) {
   const [activeId, setActiveId] = useState<string | null>(null)
   const run = useRef(0)
   const audio = useRef<HTMLAudioElement | null>(null)
-<<<<<<< HEAD
-=======
   // Chrome can forget an utterance nobody holds on to, and then never says that it ended.
   const utterance = useRef<SpeechSynthesisUtterance | null>(null)
->>>>>>> feat/working-demo
 
   const silence = useCallback(() => {
     run.current += 1
@@ -75,10 +72,7 @@ export function useSpeaker(makeAudio?: MakeAudio) {
         if (!current()) return
         if (index >= lines.length) return finish('idle')
         const words = new SpeechSynthesisUtterance(lines[index].say)
-<<<<<<< HEAD
-=======
         utterance.current = words
->>>>>>> feat/working-demo
         words.lang = 'en-US'
         // Some browsers have the feature but no voice, and never say so.
         const noVoice = window.setTimeout(() => finish('silent'), START_WITHIN_MS)
