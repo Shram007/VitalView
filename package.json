@@ -1,10 +1,10 @@
 {
-  "name": "doctor-copilot",
+  "name": "vital-view-workspace",
   "private": true,
   "scripts": {
-    "dev": "concurrently -r -k \"cd backend && uvicorn app.main:app --reload --port 8000\" \"cd frontend && npm run dev\"",
-    "dev:backend": "cd backend && uvicorn app.main:app --reload --port 8000",
-    "dev:frontend": "cd frontend && npm run dev"
+    "dev": "npm --prefix frontend run dev",
+    "dev:full": "concurrently -r -k \"npm run dev:backend\" \"npm --prefix frontend run dev:full\"",
+    "dev:backend": "cd backend && python -m uvicorn app.main:app --reload --port 8000"
   },
   "devDependencies": {
     "concurrently": "^9.0.0"
