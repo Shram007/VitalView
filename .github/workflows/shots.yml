@@ -24,7 +24,7 @@ jobs:
       - run: |
           mkdir -p shots; cd frontend; set -o pipefail; F=../shots/log.txt; : > $F
           npm ci 2>&1 | tail -5
-          for c in "npm audit" "npm run typecheck" "npm test" "npm run build"; do echo "== $c" >> $F; $c >> $F 2>&1 || echo "FAILED $c" >> $F; done
+          for c in "npm audit" "npm run typecheck" "npm test" "npm run build" "npm run build:backend"; do echo "== $c" >> $F; $c >> $F 2>&1 || echo "FAILED $c" >> $F; done
           npx playwright install --with-deps chromium webkit > /dev/null
           echo "== e2e" >> $F; CI=1 npm run e2e 2>&1 | sed 's/\x1b\[[0-9;]*m//g' >> $F || echo "FAILED e2e" >> $F
           node ../shots.mjs after >> $F 2>&1 || echo "FAILED shots" >> $F

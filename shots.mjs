@@ -33,7 +33,7 @@ for (const [name, engine, use] of sizes) {
     await page.screenshot({ path: `${out}/2-briefing-full-${name}.png`, fullPage: true })
     await page.getByLabel('Your question').fill('Any allergies?'); await page.keyboard.press('Enter')
     await page.locator('.ask').scrollIntoViewIfNeeded(); await page.waitForTimeout(200); await shot('3-ask')
-    await page.goto(base + '?b#/patient/MRN001244'); await page.waitForTimeout(400)
+    await page.goto(base + '?b#/patient/MRN011234'); await page.waitForTimeout(400)
     await page.getByRole('button', { name: 'Switch to dark mode' }).click(); await page.waitForTimeout(300); await shot('4-dark')
   }
   await browser.close()
